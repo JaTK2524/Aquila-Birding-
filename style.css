@@ -1,7 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Edu+SA+Beginner:wght@400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --text-primary: #D8DEE9;
+    --text-heading: #D8DEE9;
+    --text-link: #A7B6A7;
+}
+
 body {
     background-color:#1e211e;
+    color: var(--text-primary);
     font-family:"Jost", cursive;
     font-weight:200px;
     font-style:italic;
@@ -34,7 +41,7 @@ body {
     align-items:center;
     flex-direction: column;
     gap: 30px;
-    }
+}
 
 .bird-info img {
     width: 300px;
@@ -53,7 +60,7 @@ transform: scale(1.10);
    
 
 h1 {
-    color: #355E3B;
+    color: var(--text-heading);
     font-size: 42px;
     margin-bottom: 5px;
     text-align:center;
@@ -61,38 +68,50 @@ h1 {
 }
 
 h2 {
-    color: #4D6A52;
+    color: var(--text-primary);
     font-weight:normal;
 }
 h3 {
-    color: #4D6A52;
+    color: var(--text-primary);
     font-weight:normal;
 }
 p {
     font-size: 29px;
     line-height: 1.6;
-    color:black;
+    color: var(--text-primary);
+}
+
+.bird-info p,
+.bird-info li {
+    color: black;
 }
 
 .scientific {
     font-style: italic;
 }
 a{
-  color:black;
+  color: var(--text-link);
   text-decoration:underline;
   transition: all 0.3s;
   }
   a:visited{
-            color:black;
+            color: var(--text-link);
              }
              a:hover{
-                   color:dimgray;
+                   color: #C0C8B8;
                    cursor:pointer;
                       }
+.bird-info a,
+.bird-info a:visited {
+    color: black;
+}
+.bird-info a:hover {
+    color: dimgray;
+}
                       li{
                          margin-bottom:25px;
                          line-height: 1.6;
-                         color: black;
+                         color: var(--text-primary);
                           }
                           ul{
                               list-style-type:disc;
@@ -101,19 +120,20 @@ a{
                                     text-align:center;
                                      }
                                      .navbar a{
+                                     color: var(--text-link);
                                      text-decoration:none;
                                      }
                                      .navbar2{
                                      margin-bottom:20px;
                                      text-align:center;
-                                     color:#A7A3AE;
+                                     color:var(--text-primary);
                                      }
                                      .navbar2 a {
-                                    color:#A7A3AE;
+                                    color:var(--text-link);
                                     text-decoration:none;
                                     }
                                     .navbar2 a:hover{
-                                    color:#8A8593;
+                                    color:#C0C8B8;
                                     }
 
                                      
@@ -273,10 +293,10 @@ background-position:center;
 .featured_bird_text h3{
   transition: all 0.3s;
   text-decoration:none;
-  color:black;
+  color:var(--text-primary);
 }
 .featured_bird_text h3:hover{
-  color:dimgray;
+  color:#C0C8B8;
 }
 .bod_link{
 text-decoration:none;
