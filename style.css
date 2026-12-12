@@ -8,10 +8,7 @@
 
 body {
     background-color:#1e211e;
-    color: var(--text-primary);
     font-family:"Jost", cursive;
-    font-weight:200px;
-    font-style:italic;
     margin: 0; 
     padding: 40px;
     font-size:29px;
@@ -60,7 +57,7 @@ transform: scale(1.10);
    
 
 h1 {
-    color: var(--text-heading);
+    color: #355E3B;
     font-size: 42px;
     margin-bottom: 5px;
     text-align:center;
@@ -68,17 +65,17 @@ h1 {
 }
 
 h2 {
-    color: var(--text-primary);
+    color: #4D6A52;
     font-weight:normal;
 }
 h3 {
-    color: var(--text-primary);
+    color: #4D6A52;
     font-weight:normal;
 }
 p {
     font-size: 29px;
     line-height: 1.6;
-    color: var(--text-primary);
+    color:black;
 }
 
 .bird-info p,
@@ -90,17 +87,24 @@ p {
     font-style: italic;
 }
 a{
-  color: var(--text-link);
+  color:black;
   text-decoration:underline;
   transition: all 0.3s;
   }
   a:visited{
-            color: var(--text-link);
+            color:black;
              }
              a:hover{
-                   color: #C0C8B8;
+                   color:dimgray;
                    cursor:pointer;
                       }
+.index-page a,
+.index-page a:visited {
+    color: var(--text-link);
+}
+.index-page a:hover {
+    color: #C0C8B8;
+}
 .bird-info a,
 .bird-info a:visited {
     color: black;
@@ -111,15 +115,17 @@ a{
                       li{
                          margin-bottom:25px;
                          line-height: 1.6;
-                         color: var(--text-primary);
+                         color: black;
                           }
                           ul{
                               list-style-type:disc;
                                }
                                .navbar{
+                                    text-align:center;
+                                     }
+                                     .index-page .navbar{
                                     margin-top: 24px;
                                     margin-bottom: 28px;
-                                    text-align:center;
                                      }
                                      .navbar a{
                                      color: var(--text-link);
