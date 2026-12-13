@@ -6146,7 +6146,7 @@ bird_list = ""
 for letter in sorted(bird_groups):
     bird_list += f'<section class = bird_group>'
     bird_list += f'<h2 class = "bird_letter">{letter}</h2>'
-    bird_list += f'<ul class = "bird_list">'
+    bird_list += f'<ul class = "bird_names">'
     for bird in sorted(bird_groups[letter], key = lambda b: b['name']):
         filename = bird["name"].lower().replace(" ", "-") + ".html"
         bird_list += (
