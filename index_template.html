@@ -7,7 +7,7 @@
     <link rel = "icon" href = "Props/Aquila_Birding_Favicon.png">
 </head>
 
-<body>
+<body class="index-page">
 <audio id = "birdAudio" src = "Props/MyMusic3.mp3" autoplay muted loop ></audio>
 <button id = "muteButton" class = "audio_button" aria-label = "Click for Music">🔇</button>
 <div style = "text-align:center;">
@@ -25,9 +25,7 @@
     <div class = "index_layout">
          <div class = "bird_list">
 <h2 style = "font-weight:normal;">Browse Birds</h2>
-    <ul>
-        {{BIRD_LIST}}
-    </ul>
+    {{BIRD_LIST}}
 </div>
 <div>
 <button id = "random-bird" class = "random_button">Random Bird</button>

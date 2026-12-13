@@ -349,23 +349,27 @@ box-shadow:none;
     margin-top:150px;
     text-align:left;
     }
+/*. bird */
+.bird_group {
+    margin-bottom: 28px;
+}
+.bird_letter {
+    color: var(--text-primary);
+    font-size: 38px;
+    margin: 0 0 8px;
+    border-bottom: 1px solid rgba(216, 222, 233, 0.25);
+}
+.bird_items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.bird_items .bird {
+    margin-bottom: 8px;
+    line-height: 1.25;
+}
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-   @media (max-width: 600px) {
+@media (max-width: 600px) {
 
 
 
@@ -510,6 +514,13 @@ box-shadow:none;
     }
     .search_bar{
     margin-bottom:20px;
+    }
+    .bird_letter {
+        font-size: 30px;
+    }
+
+    .bird_items .bird {
+        margin-bottom: 10px;
     }
 
 }

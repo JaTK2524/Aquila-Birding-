@@ -6135,14 +6135,27 @@ for bird in birds:
     
 index_template = open("index_template.html", "r").read()
 
-
-
-bird_list = ""
-
+bird_groups = {}
 for bird in birds:
-    filename = bird["name"].lower().replace(" ", "-") + ".html"
-    bird_list += '<li class="bird"><a style = "text-decoration:none;" href="birds/' + filename + '">' +  bird["name"] + '</a></li>'
+   letter = bird["name"][0].upper()
+   if letter not in bird_groups:
+       bird_groups[letter] = []
 
+   bird_groups[letter].append(bird)
+bird_list = ""
+for letter in sorted(bird_groups):
+    bird_list += f'<section class = bird_group>'
+    bird_list += f'<h2 class = "bird_letter">{letter}</h2>'
+    bird_list += f'<ul class = "bird_list">'
+    for bird in sorted(bird_groups[letter], key = lambda b: b['name']):
+        filename = bird["name"].lower().replace(" ", "-") + ".html"
+        bird_list += (
+            f'<li class = "bird">'
+            f'<a style = "text-decoration:none" href = "birds/{filename}">'
+            f'{bird["name"]}</a></li>'
+        )
+        bird_list += "</ul>"
+        bird_list += "</section>"
 date = datetime.date.today().timetuple().tm_yday
 bod_random = random.Random(date)
 bird_of_the_day = bod_random.choice(birds)
