@@ -6154,8 +6154,8 @@ for letter in sorted(bird_groups):
             f'<a style = "text-decoration:none" href = "birds/{filename}">'
             f'{bird["name"]}</a></li>'
         )
-        bird_list += "</ul>"
-        bird_list += "</section>"
+    bird_list += "</ul>"
+    bird_list += "</section>"
 date = datetime.date.today().timetuple().tm_yday
 bod_random = random.Random(date)
 bird_of_the_day = bod_random.choice(birds)
