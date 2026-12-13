@@ -6088,7 +6088,8 @@ birds = [
         "IUCN Red List of Threatened Species — conservation status"
     ]
 },
-]
+] 
+
 for bird in birds:
     page = template
     page = page.replace("{{NAME}}", bird["name"])
