@@ -522,6 +522,12 @@ box-shadow:none;
     .bird_items .bird {
         margin-bottom: 10px;
     }
+    .phone_layout{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        width:100%;
+    }
 }
 
 
