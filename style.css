@@ -522,5 +522,210 @@ box-shadow:none;
     .bird_items .bird {
         margin-bottom: 10px;
     }
+}
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 450px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body,
+    .body {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .bird-info {
+        width: 90%;
+        max-width: 100%;
+        padding: 5px;
+        gap: 14px;
+    }
+
+    .bird-info img {
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    li {
+        font-size: 16px;
+        margin-bottom: 5px;
+        line-height: 1.5;
+        margin-left:0;
+    }
+
+    .search_bar {
+        width: 50%;
+        max-width: 100%;
+        height: 26px;
+        font-size: 16px;
+    }
+
+    button {
+        width: 80px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .previous_page {
+        width: 110px;
+        height: 40px;
+    }
+
+    .index_layout {
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .bird_list,
+    .bird_of_the_day,
+    .right_column {
+        width: 100%;
+    }
+
+    .bird_of_the_day_image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .featured_bird {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .featured_bird img {
+        width: 100%;
+        height: auto;
+    }
+
+    .logo {
+        width: 120px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .phone_layout{
+        width:100%;
+    }
+    .phone_layout h2{
+        display:inline-block;
+        vertical-align:middle;
+    }
+    .random_button{
+       display:inline-block;
+       vertical-align:middle;
+       margin-left:30px;
+       height:40px;
+    }
+    .logo_button_box {
+        position: static;
+    }
+
+    .logo_button_box img {
+        width: 70px;
+    }
+
+    .navbar3 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .casino_layout {
+        width: 100%;
+        max-width: 100%;
+        padding: 14px;
+        gap: 15px;
+    }
+
+    .casino_bet,
+    .casino_guess {
+        width: 100%;
+        max-width: 180px;
+        font-size: 16px;
+    }
+
+    .casino_result {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .faq_title {
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    details {
+        line-height: 1.5;
+    }
+
+    img:hover {
+        transform: none;
+    }
 }

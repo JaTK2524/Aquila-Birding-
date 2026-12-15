@@ -24,11 +24,16 @@
     <p>Birds documented: {{BIRD_COUNT}} and counting</p>
     <div class = "index_layout">
          <div class = "bird_list">
+             <div class = "phone_layout">
 <h2 style = "font-weight:normal;">Browse Birds</h2>
+
+<button id = "random-bird" class = "random_button">
+Random Bird
+</button>
+
+</div>
     {{BIRD_LIST}}
 </div>
-<div>
-<button id = "random-bird" class = "random_button">Random Bird</button>
 </div>
 <div class = "right_column">
 <section class = "bird_of_the_day">
@@ -110,7 +115,6 @@ button.addEventListener("click", function() {
           });  
           document.addEventListener("keydown", function(event) {
              if (event.ctrlKey && event.key.toLowerCase() === "m") {
-                event.preventDefault();
                 button.click();
                 } 
                }); 
