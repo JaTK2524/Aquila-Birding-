@@ -5943,7 +5943,7 @@ namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
 
 ET.register_namespace("", namespace)
 
-root = ET.Element("urlset")
+root = ET.Element(f"{{{namespace}}}urlset")
 
 # Add homepage
 
