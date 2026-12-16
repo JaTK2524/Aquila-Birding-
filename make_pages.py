@@ -1,5 +1,6 @@
 import random
 import datetime
+import xml.etree.ElementTree as ET
 
 template = open("template.html", "r").read()
 
@@ -5933,5 +5934,40 @@ index = index.replace("{{BIRD_OF_THE_DAY}}", bird_of_the_day["name"])
 index = index.replace("{{BOD_FILENAME}}", bod_filename)
 index = index.replace("{{BOD_IMAGE}}", bod_image)
 open("index.html", "w").write(index)
+
+# MAKE SITEMAP
+
+base_url = "https://jatk2524.github.io/Aquila-Birding"
+
+namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
+
+ET.register_namespace("", namespace)
+
+root = ET.Element("urlset")
+
+# Add homepage
+
+url = ET.SubElement(root, "url")
+ET.SubElement(url, "loc").text = base_url + "/"
+
+# Add individual bird pages
+
+for bird in birds:
+
+    filename = bird["name"].lower().replace(" ", "-") + ".html"
+
+    url = ET.SubElement(root, "url")
+
+    ET.SubElement(url, "loc").text = base_url + "/birds/" + filename
+
+# Save sitemap
+
+tree = ET.ElementTree(root)
+
+ET.indent(tree, space="    ")
+
+tree.write("sitemap.xml", encoding="utf-8", xml_declaration=True)
+
+print("Sitemap Generated!")
 
 print("Pages Done, Sir")
