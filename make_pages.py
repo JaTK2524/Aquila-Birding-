@@ -1080,7 +1080,7 @@ birds = [
     "name": "Blue-eared Kingfisher",
     "scientific": "Alcedo meninting",
     "description": "The Blue-eared Kingfisher is a small, dark kingfisher with deep blue upperparts, a rich orange underside and a narrow, pointed bill. It is usually darker and more saturated in colour than the Common Kingfisher, with blue ear-coverts that contribute to its name. It favours shaded streams and forested waterways, often perching quietly over clear water before diving for small fish or aquatic invertebrates. Its preference for forest streams makes it less frequently encountered than the familiar kingfisher of open ponds and canals.",
-    "image": "Blue-EaredKingfisher1.jpg",
+    "image": "Blue-earedKingfisher1.jpg",
     "quick_facts": {
         "family": "Alcedinidae",
         "size": "About 16 cm",
