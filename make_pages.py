@@ -1022,7 +1022,7 @@ birds = [
     "name": "Black-winged Stilt",
     "scientific": "Himantopus himantopus",
     "description": "A very slender wader with exceptionally long pink legs, a fine straight bill and sharply contrasting black-and-white plumage, the Black-winged Stilt is unmistakable at close range. Adults have a white body and black wings, while the amount of black on the head varies among individuals and populations. It feeds in shallow freshwater and brackish wetlands, saltpans and flooded fields, picking small prey from the water or mud. Its long legs allow it to wade in water too deep for many other small shorebirds.",
-    "image": "Black-WingedStilt1.jpg",
+    "image": "Black-wingedStilt1.jpg",
     "quick_facts": {
         "family": "Recurvirostridae",
         "size": "About 35–40 cm",
