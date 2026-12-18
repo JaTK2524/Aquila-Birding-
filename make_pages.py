@@ -2268,7 +2268,7 @@ birds = [
     'name': 'European Bee-eater',
     'scientific': 'Merops apiaster',
     'description': 'The European Bee-eater is a brightly coloured bird with a slender body, long pointed wings and elongated central tail feathers. Its plumage combines a yellow throat, turquoise-blue underparts, chestnut upperparts and a black eye-stripe. It feeds mainly on flying insects, especially bees and wasps, which it catches in the air from an exposed perch. Before swallowing a stinging insect, it often beats it against a branch to remove the sting. The species inhabits open country, river valleys, farmland and areas with suitable sandy banks for nesting. Bee-eaters are highly social and frequently gather in noisy groups. They excavate nesting tunnels in sandy or earthen banks, often forming colonies.',
-    'image': 'EuropeanBee-Eater1.jpg',
+    'image': 'EuropeanBee-eater1.jpg',
     'quick_facts': {
         'family': 'Meropidae',
         'size': 'About 25–29 cm, including elongated tail feathers',
