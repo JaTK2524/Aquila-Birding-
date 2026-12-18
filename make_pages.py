@@ -3780,7 +3780,7 @@ birds = [
     'name': 'Little Ringed Plover',
     'scientific': 'Anarhynchus dubius',
     'description': 'The Little Ringed Plover is a small, delicately built wader found around freshwater wetlands, riverbanks, gravel beds and exposed muddy margins. Its upperparts are sandy grey-brown, while the underparts are white. Adults in breeding plumage have a conspicuous black band across the forehead, a black eye-mask and a black breast band, creating a distinctive ring-like pattern around the head and chest. The bill is short and dark, while the legs are yellowish and the eye has a noticeable yellow ring. Females are generally similar to males but may have slightly less sharply defined black markings. It feeds by running a short distance, stopping suddenly and picking small invertebrates from the ground. Its nest is a shallow scrape on open gravel or sand, where the eggs are remarkably well camouflaged.',
-    'image': 'LittleRingedPlover1.jpg',
+    'image': 'Little-RingedPlover1.jpg',
     'quick_facts': {
         'family': 'Charadriidae',
         'size': 'Approximately 15–18 cm in length.',
