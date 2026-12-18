@@ -3419,7 +3419,7 @@ birds = [
     'name': 'Indian Spot-billed Duck',
     'scientific': 'Anas poecilorhyncha',
     'description': 'The Indian Spot-billed Duck is a medium-to-large dabbling duck found across the Indian subcontinent and parts of East Asia. Its body is predominantly brown and grey, with dark-edged feathers that create a finely scaled appearance. The bill is black with a bright yellow tip, and birds of the nominate Indian subspecies usually show a red spot near the base of the bill. A green speculum on the wing is bordered by white, while the pale tertial feathers form a conspicuous stripe along the folded wing. Males and females are broadly similar, although females are often slightly smaller and may have a less conspicuous bill marking. The species inhabits freshwater lakes, marshes, ponds, rice fields and slow-moving rivers, where it feeds by dabbling and grazing at the water’s edge. It is often found in pairs or small groups, although larger gatherings occur outside the breeding season.',
-    'image': 'IndianSpot-BilledDuck1.jpg',
+    'image': 'IndianSpot-billedDuck1.jpg',
     'quick_facts': {
         'family': 'Anatidae',
         'size': 'Approximately 55–63 cm in length.',
